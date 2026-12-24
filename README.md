@@ -1,5 +1,7 @@
 # Setup OpenClaw with Gemini 3.1 Flash-Lite + SearXNG for $0: Ultimate Cheat Sheet
 
+**Full guide:** [How to set up OpenClaw for free with Gemini and SearXNG](https://vivekshetye.com/blog/openclaw-setup-gemini-searxng) · [Watch the video](https://youtu.be/xPCuuikdu8g)
+
 ### 1. The Environment Setup
 * **UTM (macOS):** [mac.getutm.app](https://mac.getutm.app/).
 * **Alternatives:** Use **VirtualBox**, **VMware**, or **WSL2** if you are on Windows/Linux.
